@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>QRIS Setup Guide - PT JSU</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+                font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                padding: 20px;
+                min-height: 100vh;
+            }
+            .container {
+                max-width: 800px;
+                margin: 0 auto;
+                background: white;
+                border-radius: 20px;
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+                overflow: hidden;
+            }
+            .header {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                padding: 40px;
+                text-align: center;
+            }
+            .header h1 {
+                font-size: 2.5em;
+                margin-bottom: 10px;
+            }
+            .header p {
+                font-size: 1.2em;
+                opacity: 0.9;
+            }
+            .content {
+                padding: 40px;
+            }
+            .status-box {
+                background: #f0fdf4;
+                border-left: 4px solid #22c55e;
+                padding: 20px;
+                margin-bottom: 30px;
+                border-radius: 8px;
+            }
+            .status-box.warning {
+                background: #fef3c7;
+                border-left-color: #f59e0b;
+            }
+            .status-box h3 {
+                color: #166534;
+                margin-bottom: 10px;
+            }
+            .status-box.warning h3 {
+                color: #92400e;
+            }
+            .steps {
+                margin: 30px 0;
+            }
+            .step {
+                background: #f9fafb;
+                padding: 20px;
+                margin-bottom: 15px;
+                border-radius: 10px;
+                border-left: 4px solid #667eea;
+            }
+            .step h4 {
+                color: #667eea;
+                margin-bottom: 10px;
+                font-size: 1.2em;
+            }
+            .step p {
+                color: #4b5563;
+                line-height: 1.6;
+            }
+            .code {
+                background: #1f2937;
+                color: #10b981;
+                padding: 15px;
+                border-radius: 8px;
+                font-family: "Courier New", monospace;
+                margin: 10px 0;
+                overflow-x: auto;
+            }
+            .button {
+                display: inline-block;
+                background: #667eea;
+                color: white;
+                padding: 12px 30px;
+                border-radius: 8px;
+                text-decoration: none;
+                font-weight: bold;
+                margin: 10px 10px 10px 0;
+                transition: all 0.3s;
+            }
+            .button:hover {
+                background: #5568d3;
+                transform: translateY(-2px);
+                box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+            }
+            .checklist {
+                list-style: none;
+                margin: 20px 0;
+            }
+            .checklist li {
+                padding: 10px;
+                margin: 5px 0;
+                background: #f9fafb;
+                border-radius: 5px;
+            }
+            .checklist li:before {
+                content: "☐ ";
+                color: #667eea;
+                font-weight: bold;
+                margin-right: 10px;
+            }
+            .info-box {
+                background: #eff6ff;
+                border: 1px solid #3b82f6;
+                padding: 20px;
+                border-radius: 10px;
+                margin: 20px 0;
+            }
+            .info-box h4 {
+                color: #1e40af;
+                margin-bottom: 10px;
+            }
+            .footer {
+                background: #f9fafb;
+                padding: 30px;
+                text-align: center;
+                color: #6b7280;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="header">
+                <h1>📱 QRIS Setup Guide</h1>
+                <p>PT Jaya Satwa Unggul</p>
+            </div>
+
+            <div class="content">
+                <div class="status-box">
+                    <h3>✅ Setup Berhasil!</h3>
+                    <p>
+                        Struktur folder dan kode sudah siap. Tinggal menambahkan
+                        gambar QRIS.
+                    </p>
+                </div>
+
+                <div class="status-box warning">
+                    <h3>⚠️ Action Required</h3>
+                    <p>
+                        Anda perlu menambahkan file
+                        <strong>qris.png</strong> secara manual ke folder yang
+                        sudah disiapkan.
+                    </p>
+                </div>
+
+                <div class="steps">
+                    <h2 style="margin-bottom: 20px; color: #1f2937">
+                        📋 Langkah-langkah
+                    </h2>
+
+                    <div class="step">
+                        <h4>1. Simpan Gambar QRIS</h4>
+                        <p>
+                            Download gambar QRIS yang Anda terima dan simpan
+                            sebagai <code>qris.png</code>
+                        </p>
+                    </div>
+
+                    <div class="step">
+                        <h4>2. Copy ke Folder</h4>
+                        <p>Letakkan file di lokasi berikut:</p>
+                        <div class="code">public/images/qris/qris.png</div>
+                    </div>
+
+                    <div class="step">
+                        <h4>3. Verifikasi</h4>
+                        <p>
+                            Jalankan script checker untuk memastikan file sudah
+                            benar:
+                        </p>
+                        <div class="code">php check_qris.php</div>
+                        <p style="margin-top: 10px">
+                            Atau di Windows, double-click file:
+                        </p>
+                        <div class="code">setup_qris.bat</div>
+                    </div>
+
+                    <div class="step">
+                        <h4>4. Test di Browser</h4>
+                        <p>Jalankan aplikasi dan test halaman checkout:</p>
+                        <div class="code">php artisan serve</div>
+                        <p style="margin-top: 10px">
+                            Kemudian buka:
+                            <a
+                                href="http://localhost:8000/checkout"
+                                target="_blank"
+                                >http://localhost:8000/checkout</a
+                            >
+                        </p>
+                    </div>
+                </div>
+
+                <div class="info-box">
+                    <h4>📝 Detail QRIS</h4>
+                    <p>
+                        <strong>Merchant:</strong> Warung JSU, Kec Cicurug Desa
+                        Tenjolaya
+                    </p>
+                    <p><strong>NMID:</strong> ID1024316036473</p>
+                    <p><strong>Merchant Code:</strong> A01</p>
+                </div>
+
+                <h3 style="margin: 30px 0 15px; color: #1f2937">✓ Checklist</h3>
+                <ul class="checklist">
+                    <li>Gambar QRIS sudah disimpan sebagai qris.png</li>
+                    <li>File sudah di-copy ke public/images/qris/</li>
+                    <li>Jalankan check_qris.php untuk verifikasi</li>
+                    <li>Test halaman checkout</li>
+                    <li>Test halaman confirmation</li>
+                    <li>Verifikasi di admin panel</li>
+                </ul>
+
+                <div style="margin-top: 40px; text-align: center">
+                    <a href="../QRIS_FINAL_INSTRUCTIONS.md" class="button"
+                        >📖 Baca Instruksi Lengkap</a
+                    >
+                    <a href="javascript:window.location.reload()" class="button"
+                        >🔄 Refresh</a
+                    >
+                </div>
+            </div>
+
+            <div class="footer">
+                <p><strong>PT Jaya Satwa Unggul</strong></p>
+                <p>E-Commerce Pakan Ternak</p>
+                <p style="margin-top: 10px; font-size: 0.9em">
+                    Dokumentasi: CARA_MENAMBAHKAN_QRIS.md |
+                    QRIS_SETUP_SUMMARY.md
+                </p>
+            </div>
+        </div>
+
+        <script>
+            // Check if qris.png exists
+            fetch("/images/qris/qris.png")
+                .then((response) => {
+                    if (response.ok) {
+                        document.querySelector(
+                            ".status-box.warning"
+                        ).innerHTML = `
+                        <h3>✅ QRIS Sudah Ditambahkan!</h3>
+                        <p>File qris.png sudah ditemukan. Sistem siap digunakan!</p>
+                    `;
+                        document
+                            .querySelector(".status-box.warning")
+                            .classList.remove("warning");
+                    }
+                })
+                .catch(() => {
+                    // File not found, keep warning
+                });
+        </script>
+    </body>
+</html>

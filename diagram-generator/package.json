@@ -1,0 +1,34 @@
+{
+    "name": "unified-system-diagram-generator",
+    "version": "1.0.0",
+    "description": "Tool untuk menggabungkan dua diagram sistem e-commerce PT Jaya Satwa Unggul menjadi satu diagram terintegrasi dalam format Draw.io",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "test": "jest",
+        "test:watch": "jest --watch",
+        "generate": "node src/cli.js"
+    },
+    "keywords": [
+        "diagram",
+        "drawio",
+        "e-commerce",
+        "hot-fit",
+        "system-integration"
+    ],
+    "author": "PT Jaya Satwa Unggul",
+    "license": "MIT",
+    "dependencies": {
+        "xml2js": "^0.6.2",
+        "fs-extra": "^11.1.1",
+        "commander": "^11.1.0",
+        "chalk": "^4.1.2"
+    },
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "fast-check": "^3.15.0"
+    },
+    "engines": {
+        "node": ">=16.0.0"
+    }
+}

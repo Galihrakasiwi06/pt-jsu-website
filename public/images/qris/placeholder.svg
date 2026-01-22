@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="500" viewBox="0 0 400 500">
+  <!-- Background -->
+  <rect width="400" height="500" fill="#f3f4f6"/>
+  
+  <!-- QRIS Logo Area -->
+  <rect x="50" y="30" width="300" height="60" fill="#e5e7eb" rx="8"/>
+  <text x="200" y="65" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#6b7280" text-anchor="middle">QRIS</text>
+  
+  <!-- QR Code Placeholder -->
+  <rect x="100" y="120" width="200" height="200" fill="#ffffff" stroke="#d1d5db" stroke-width="2" rx="4"/>
+  <text x="200" y="230" font-family="Arial, sans-serif" font-size="16" fill="#9ca3af" text-anchor="middle">QR Code</text>
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="12" fill="#9ca3af" text-anchor="middle">Placeholder</text>
+  
+  <!-- Merchant Info -->
+  <text x="200" y="350" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#374151" text-anchor="middle">WARUNG JSU</text>
+  <text x="200" y="370" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">Kec Cicurug Desa Tenjolaya</text>
+  
+  <!-- NMID -->
+  <text x="200" y="400" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">NMID: ID1024316036473</text>
+  
+  <!-- Merchant Code -->
+  <text x="200" y="425" font-family="Arial, sans-serif" font-size="12" fill="#6b7280" text-anchor="middle">A01</text>
+  
+  <!-- Instructions -->
+  <text x="200" y="460" font-family="Arial, sans-serif" font-size="10" fill="#ef4444" text-anchor="middle">⚠️ Tambahkan file qris.png untuk menampilkan QR Code asli</text>
+  <text x="200" y="480" font-family="Arial, sans-serif" font-size="10" fill="#9ca3af" text-anchor="middle">Lihat CARA_MENAMBAHKAN_QRIS.md untuk instruksi</text>
+</svg>

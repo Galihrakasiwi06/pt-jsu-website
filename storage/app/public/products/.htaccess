@@ -1,0 +1,18 @@
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine Off
+</IfModule>
+
+# Allow access to all files in products directory
+<Files "*">
+    Order allow,deny
+    Allow from all
+    Require all granted
+</Files>
+
+# Specifically allow image files
+<FilesMatch "\.(jpg|jpeg|png|gif|webp|svg)$">
+    Order allow,deny
+    Allow from all
+    Require all granted
+</FilesMatch>
